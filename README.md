@@ -1,6 +1,6 @@
 # Yuki’s mouse cursor
 
-**Yuki’s mouse cursor** 是一套由暮木（Mumu）制作的 Windows 像素风动态鼠标指针。粉发的 Yuki 和圆滚滚的黑猫，把每一次点击、输入和等待都变成桌面上的小剧场。
+**Yuki’s mouse cursor** 是一套 Windows 像素风动态鼠标指针。粉发的 Yuki 和黑猫 杂鱼 ，把每一次点击、输入和等待都变成桌面上的小剧场。
 
 ![Yuki’s mouse cursor 封面](assets/banner.png)
 
