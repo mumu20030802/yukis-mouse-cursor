@@ -1,0 +1,5 @@
+# Keep Windows cursor binaries and preview images byte-for-byte intact.
+*.ani binary
+*.png binary
+*.gif binary
+*.inf -text
